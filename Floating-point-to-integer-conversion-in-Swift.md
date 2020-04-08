@@ -14,6 +14,7 @@ FPs have 3 components:
 3. `exponent`
 
 `let magnitude = x.significand * F.radix ** x.exponent`
+
 _NOTE:_ `radix` is 2 for `Float` and `Double`
 
 > FP with unsigned 4-bit exponent: 2 ** (2 ** 15 - 1)
