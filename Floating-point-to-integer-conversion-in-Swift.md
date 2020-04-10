@@ -1,3 +1,5 @@
+### [Origin of this entry: PR #65](https://github.com/DataDog/dd-sdk-ios/pull/65#discussion_r403138015)
+
 ### Real quick floating point recap
 
 _TL;DR: FPs can go up to very very large numbers_
