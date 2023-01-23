@@ -1,7 +1,7 @@
 Documents:
 * [[Release Notes Template]]
 
-Contributing guideds:
+Contribution guides:
 * [How to use `DatadogCoreProxy` in tests?](https://github.com/DataDog/dd-sdk-ios/wiki/How-to-use-%60DatadogCoreProxy%60-in-tests%3F)
 
 TIL:
