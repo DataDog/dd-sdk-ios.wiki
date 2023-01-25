@@ -2,6 +2,7 @@ Documents:
 * [[Release Notes Template]]
 
 Contribution guides:
+* [Understanding test pyramid in Datadog iOS SDK project](https://github.com/DataDog/dd-sdk-ios/wiki/Test-pyramid-for-Datadog-iOS-SDK)
 * [How to use `DatadogCoreProxy` in tests?](https://github.com/DataDog/dd-sdk-ios/wiki/How-to-use-%60DatadogCoreProxy%60-in-tests%3F)
 * [Doing complex assertions in tests with `DDAssert*`](https://github.com/DataDog/dd-sdk-ios/wiki/Doing-complex-assertions-in-tests-with-%60DDAssert*%60)
 
