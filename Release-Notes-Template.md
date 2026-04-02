@@ -7,7 +7,7 @@
 * <one by one, new features - give PR reference and (if appropriate) the Issue reference with thanks to community members)>
 * <e.g.: "`foo.bar()` API is introduced, to help with foo (#<PR.id>), solves #<Issue.id> (thanks @<community.member>)">
 
-### (optional) Bug Fixes
+### (optional) Fixes
 
 * <one by one, bug fixes - give the PR reference and (if appropriate) the Issue reference with thanks to community members)>
 * <e.g.: "`foo.bar()` API is fixed (#<PR.id>), solves #<Issue.id> (thanks @<community.member>)">
