@@ -42,5 +42,6 @@
 <summary>See details</summary>
 </details>
 
-**Full Changelog**: https://github.com/DataDog/dd-sdk-ios/compare/<previous version>...<version being released version>
+**Full Changelog**: https://github.com/DataDog/dd-sdk-ios/compare/previous-version...version-being-released
+
 <For example: https://github.com/DataDog/dd-sdk-ios/compare/3.8.3...3.9.0>
