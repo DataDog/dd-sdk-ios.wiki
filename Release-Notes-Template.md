@@ -1,3 +1,5 @@
+## What's Changed
+
 <if the release bring a significant update, point it here in one or two short sentences>
 
 ### (optional) Features
@@ -39,3 +41,6 @@
 <details>
 <summary>See details</summary>
 </details>
+
+**Full Changelog**: https://github.com/DataDog/dd-sdk-ios/compare/<previous version>...<version being released version>
+<For example: https://github.com/DataDog/dd-sdk-ios/compare/3.8.3...3.9.0>
